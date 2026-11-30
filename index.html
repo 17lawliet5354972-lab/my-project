@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">  
+<head>
+  <meta charset="UTF-8" />
+  <title>Product Catalog</title>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Catalog</title>
+    <style>
+        body {
+          font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+          background: #f6f7f9;
+          color: #1f2937;
+          margin: 0;
+        }
+        h1 { text-align: center; padding: 24px 0 8px; margin: 0; }
+        .grid {
+          max-width: 1000px;
+          margin: 24px auto;
+          padding: 0 16px;
+          display: grid;
+          grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+          gap: 20px;
+        }
+        .card {
+          background: #fff;
+          border: 1px solid #e5e7eb;
+          border-radius: 12px;
+          padding: 16px;
+        }
+        .category { font-size: 0.75rem; color: #2563eb; font-weight: 600; }
+        .card h2 { font-size: 1.05rem; margin: 4px 0 6px; }
+        .card p { font-size: 0.875rem; color: #6b7280; margin: 0 0 12px; }
+        .price { font-weight: 700; }
+    </style>
+</head>
+<body>
+  <h1>2026 Product Catalog</h1>
+  <div class="grid">
+    <div class="card">
+        <span class="category">Phone</span>
+        <h2>iPhone Duo</h2>
+        <p>Get an Apple Gift Card up to $140 when you buy an eligible iPhone</p>
+        <span class="price">$3490</span>
+    </div>
+
+    <div class="card">
+      <span class="category">Tablet</span>
+      <h2>iPad</h2>
+      <p>Get an Apple Gift Card up to $175 when you buy an eligible iPad.</p>
+      <span class="price">$1999</span>
+    </div>
+
+    <div class="card">
+      <span class="category">Computer</span>
+      <h2>Mac</h2>
+      <p>Get an Apple Gift Card up to $420 when you buy an eligible Mac.</p>
+      <span class="price">$4799</span>
+    </div>
+  </div>
+</body>
+</html>
